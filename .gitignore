@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.local
+*.pem
+
+# Backend
+minitask-pacto-mais/target/
+minitask-pacto-mais/.idea/
+minitask-pacto-mais/*.iml
+
+# Frontend
+minitask-pacto-mais-front/node_modules/
+minitask-pacto-mais-front/dist/
+
+# IDE / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Nested git (ao consolidar monorepo, remova estes diretórios)
+# minitask-pacto-mais/.git/
+# minitask-pacto-mais-front/.git/
